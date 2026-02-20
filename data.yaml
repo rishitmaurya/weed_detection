@@ -1,0 +1,7 @@
+train: C:\Users\rishi\OneDrive\Desktop\yashProject\Yash_Project\Segmentation_Weed\images\train
+val: C:\Users\rishi\OneDrive\Desktop\yashProject\Yash_Project\Segmentation_Weed\images\val
+nc: 3
+names:
+- Bean
+- Soybean
+- Weed

@@ -1,0 +1,6 @@
+train: /content/dataset/train/images
+val: /content/dataset/valid/images
+test: /content/dataset/test/images  # Optional
+
+nc: 3
+names: ['Bean', 'Soybean', 'Weed']
